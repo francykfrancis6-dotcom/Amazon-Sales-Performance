@@ -27,7 +27,7 @@ o	Geography: sales by state or city
 o	Order & Fulfilment: orders by status, fulfilment method, and courier status
 5.	Add interactivity: Use date, category, status, and fulfilment slicers. Add page navigation so viewers can move between report pages.
 6.	Present findings: Write evidence-based insights and recommendations using actual chart results.
-7.	
+   
 Expected outcome
 A cleaned dataset, Excel PivotTables, and a multi-page Power BI report that helps explore sales trends, product demand, geographic distribution, and fulfilment patterns.
 
